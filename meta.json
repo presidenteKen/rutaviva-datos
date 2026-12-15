@@ -3,7 +3,7 @@
  "ciudad": "zaragoza",
  "formato": 1,
  "actualizado": "2026-12-15T10:30:00+01:00",
- "publicado": "2026-12-15T11:30:00+01:00",
+ "publicado": "2026-12-15T12:30:00+01:00",
  "cambios": [],
  "versiones": {
   "network.json": "901af42feca0",
@@ -15,12 +15,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 51,
-   "fecha": "2026-12-15T11:30:00+01:00"
+   "fecha": "2026-12-15T12:30:00+01:00"
   },
   "avanza": {
    "ok": true,
    "n": 7,
-   "fecha": "2026-12-15T11:15:01+01:00"
+   "fecha": "2026-12-15T12:15:00+01:00"
   }
  },
  "gtfs": {
@@ -40,8 +40,8 @@
   "GTFS: Avanza Zaragoza y Gobierno de Aragón (NAP)"
  ],
  "equipo": {
-  "bateria": 42,
-  "temperatura": 20.8,
+  "bateria": 41,
+  "temperatura": 20.6,
   "cargando": false,
   "salud": "GOOD"
  }
