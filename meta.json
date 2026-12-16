@@ -2,12 +2,14 @@
  "app": "rutaviva",
  "ciudad": "zaragoza",
  "formato": 1,
- "actualizado": "2026-12-16T00:00:00+01:00",
- "publicado": "2026-12-16T09:15:00+01:00",
- "cambios": [],
+ "actualizado": "2026-12-16T10:00:01+01:00",
+ "publicado": "2026-12-16T10:00:01+01:00",
+ "cambios": [
+  "alerts.json"
+ ],
  "versiones": {
   "network.json": "901af42feca0",
-  "alerts.json": "be3cd1977c98",
+  "alerts.json": "374d05e4999b",
   "labels.json": "73662265f627",
   "schedule.json": "d3d412ced069"
  },
@@ -15,13 +17,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "fecha": "2026-12-16T09:15:00+01:00"
+   "fecha": "2026-12-16T10:00:01+01:00"
   },
   "avanza": {
-   "ok": false,
-   "error": "sin conexión",
-   "n": 8,
-   "fecha": "2026-12-16T04:45:00+01:00"
+   "ok": true,
+   "n": 0,
+   "fecha": "2026-12-16T10:00:01+01:00"
   }
  },
  "gtfs": {
@@ -34,7 +35,7 @@
    "hasta": "20261207"
   }
  },
- "avisos": 61,
+ "avisos": 53,
  "siguiente_en_min": 15,
  "atribucion": [
   "Origen de los datos: Ayuntamiento de Zaragoza",
@@ -42,7 +43,7 @@
  ],
  "equipo": {
   "bateria": 5,
-  "temperatura": 21.7,
+  "temperatura": 22.5,
   "cargando": false,
   "salud": "GOOD"
  }
