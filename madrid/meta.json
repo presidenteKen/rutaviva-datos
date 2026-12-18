@@ -2,14 +2,14 @@
  "app": "rutaviva",
  "ciudad": "madrid",
  "formato": 1,
- "actualizado": "2026-12-18T08:35:00+01:00",
- "publicado": "2026-12-18T08:35:00+01:00",
+ "actualizado": "2026-12-18T09:15:00+01:00",
+ "publicado": "2026-12-18T09:15:00+01:00",
  "cambios": [
   "alerts.json"
  ],
  "versiones": {
   "network.json": "03fa2b13fa04",
-  "alerts.json": "1239c7ed90c1",
+  "alerts.json": "c910b7ee4325",
   "labels.json": "cb176aa61ba3",
   "schedule.json": "03fe20cc87aa"
  },
@@ -17,12 +17,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 46,
-   "fecha": "2026-12-18T08:35:00+01:00"
+   "fecha": "2026-12-18T09:15:00+01:00"
   },
   "emt": {
    "ok": true,
-   "n": 36,
-   "fecha": "2026-12-18T08:35:00+01:00"
+   "n": 37,
+   "fecha": "2026-12-18T09:15:00+01:00"
   }
  },
  "gtfs": {
@@ -31,7 +31,7 @@
    "hasta": "20271231"
   }
  },
- "avisos": 82,
+ "avisos": 83,
  "siguiente_en_min": 20,
  "atribucion": [
   "Origen de los datos: Ayuntamiento de Madrid (datos.madrid.es)",
