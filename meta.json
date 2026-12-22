@@ -3,7 +3,7 @@
  "ciudad": "zaragoza",
  "formato": 1,
  "actualizado": "2026-12-22T11:35:00+01:00",
- "publicado": "2026-12-22T15:45:00+01:00",
+ "publicado": "2026-12-22T16:50:00+01:00",
  "cambios": [],
  "versiones": {
   "network.json": "901af42feca0",
@@ -15,12 +15,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 43,
-   "fecha": "2026-12-22T15:45:00+01:00"
+   "fecha": "2026-12-22T16:50:00+01:00"
   },
   "avanza": {
    "ok": true,
    "n": 0,
-   "fecha": "2026-12-22T15:45:00+01:00"
+   "fecha": "2026-12-22T16:50:00+01:00"
   }
  },
  "gtfs": {
@@ -35,13 +35,14 @@
  },
  "avisos": 47,
  "siguiente_en_min": 15,
+ "latido_min": 60,
  "atribucion": [
   "Origen de los datos: Ayuntamiento de Zaragoza",
   "GTFS: Avanza Zaragoza y Gobierno de Aragón (NAP)"
  ],
  "equipo": {
   "bateria": 92,
-  "temperatura": 27.0,
+  "temperatura": 27.3,
   "cargando": false,
   "salud": "GOOD"
  }
