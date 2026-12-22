@@ -3,7 +3,7 @@
  "ciudad": "zaragoza",
  "formato": 1,
  "actualizado": "2026-12-22T11:35:00+01:00",
- "publicado": "2026-12-22T17:50:00+01:00",
+ "publicado": "2026-12-22T18:24:57+01:00",
  "cambios": [],
  "versiones": {
   "network.json": "901af42feca0",
@@ -15,12 +15,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 43,
-   "fecha": "2026-12-22T17:50:00+01:00"
+   "fecha": "2026-12-22T18:24:57+01:00"
   },
   "avanza": {
    "ok": true,
    "n": 0,
-   "fecha": "2026-12-22T17:50:00+01:00"
+   "fecha": "2026-12-22T18:24:57+01:00"
   }
  },
  "gtfs": {
@@ -42,8 +42,8 @@
  ],
  "equipo": {
   "bateria": 90,
-  "temperatura": 24.6,
-  "cargando": false,
+  "temperatura": 25.6,
+  "cargando": true,
   "salud": "GOOD"
  }
 }
