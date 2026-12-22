@@ -3,10 +3,8 @@
  "ciudad": "madrid",
  "formato": 1,
  "actualizado": "2026-12-22T00:50:00+01:00",
- "publicado": "2026-12-22T00:50:00+01:00",
- "cambios": [
-  "network.json"
- ],
+ "publicado": "2026-12-22T01:50:00+01:00",
+ "cambios": [],
  "versiones": {
   "network.json": "d67bf26b97cb",
   "alerts.json": "2ddb3a2738cd",
@@ -40,8 +38,8 @@
   "EMT Madrid MobilityLabs"
  ],
  "equipo": {
-  "bateria": 58,
-  "temperatura": 25.8,
+  "bateria": 57,
+  "temperatura": 22.8,
   "cargando": false,
   "salud": "GOOD"
  }
