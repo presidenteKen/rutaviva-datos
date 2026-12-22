@@ -2,14 +2,14 @@
  "app": "rutaviva",
  "ciudad": "madrid",
  "formato": 1,
- "actualizado": "2026-12-22T20:55:01+01:00",
- "publicado": "2026-12-22T20:55:01+01:00",
+ "actualizado": "2026-12-22T21:35:00+01:00",
+ "publicado": "2026-12-22T21:35:00+01:00",
  "cambios": [
   "alerts.json"
  ],
  "versiones": {
   "network.json": "d67bf26b97cb",
-  "alerts.json": "e1d42d0df768",
+  "alerts.json": "8e5945f6f771",
   "labels.json": "cb176aa61ba3",
   "schedule.json": "a15fc5eaa966"
  },
@@ -17,12 +17,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 48,
-   "fecha": "2026-12-22T20:55:01+01:00"
+   "fecha": "2026-12-22T21:35:00+01:00"
   },
   "emt": {
    "ok": true,
    "n": 21,
-   "fecha": "2026-12-22T20:55:01+01:00"
+   "fecha": "2026-12-22T21:35:00+01:00"
   }
  },
  "gtfs": {
@@ -39,8 +39,8 @@
   "EMT Madrid MobilityLabs"
  ],
  "equipo": {
-  "bateria": 99,
-  "temperatura": 25.0,
+  "bateria": 98,
+  "temperatura": 24.9,
   "cargando": false,
   "salud": "GOOD"
  }
