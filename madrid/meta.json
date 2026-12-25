@@ -3,10 +3,8 @@
  "ciudad": "madrid",
  "formato": 1,
  "actualizado": "2026-12-25T16:15:00+01:00",
- "publicado": "2026-12-25T16:15:00+01:00",
- "cambios": [
-  "alerts.json"
- ],
+ "publicado": "2026-12-25T17:15:00+01:00",
+ "cambios": [],
  "versiones": {
   "network.json": "a57071236ca1",
   "alerts.json": "ddae368fc9ab",
@@ -17,12 +15,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "fecha": "2026-12-25T16:15:00+01:00"
+   "fecha": "2026-12-25T17:15:00+01:00"
   },
   "emt": {
    "ok": true,
    "n": 22,
-   "fecha": "2026-12-25T16:15:00+01:00"
+   "fecha": "2026-12-25T17:15:00+01:00"
   }
  },
  "gtfs": {
@@ -39,8 +37,8 @@
   "EMT Madrid MobilityLabs"
  ],
  "equipo": {
-  "bateria": 98,
-  "temperatura": 23.7,
+  "bateria": 97,
+  "temperatura": 23.4,
   "cargando": false,
   "salud": "GOOD"
  }
