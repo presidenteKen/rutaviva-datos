@@ -2,14 +2,14 @@
  "app": "rutaviva",
  "ciudad": "madrid",
  "formato": 1,
- "actualizado": "2026-12-26T15:15:01+01:00",
- "publicado": "2026-12-26T15:15:01+01:00",
+ "actualizado": "2026-12-26T15:35:00+01:00",
+ "publicado": "2026-12-26T15:35:00+01:00",
  "cambios": [
   "alerts.json"
  ],
  "versiones": {
   "network.json": "b686b206d492",
-  "alerts.json": "fa47082c1b41",
+  "alerts.json": "05c1b02ab70c",
   "labels.json": "cb176aa61ba3",
   "schedule.json": "3cd0f9be6fba"
  },
@@ -17,12 +17,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "fecha": "2026-12-26T15:15:01+01:00"
+   "fecha": "2026-12-26T15:35:00+01:00"
   },
   "emt": {
    "ok": true,
    "n": 21,
-   "fecha": "2026-12-26T15:15:01+01:00"
+   "fecha": "2026-12-26T15:35:00+01:00"
   }
  },
  "gtfs": {
@@ -40,7 +40,7 @@
  ],
  "equipo": {
   "bateria": 75,
-  "temperatura": 24.0,
+  "temperatura": 24.3,
   "cargando": false,
   "salud": "GOOD"
  }
