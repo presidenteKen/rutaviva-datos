@@ -2,27 +2,27 @@
  "app": "rutaviva",
  "ciudad": "madrid",
  "formato": 1,
- "actualizado": "2026-12-27T06:55:00+01:00",
- "publicado": "2026-12-27T06:55:00+01:00",
+ "actualizado": "2026-12-27T07:15:01+01:00",
+ "publicado": "2026-12-27T07:15:01+01:00",
  "cambios": [
   "alerts.json"
  ],
  "versiones": {
   "network.json": "fc5f743103a7",
-  "alerts.json": "20baab03c0a3",
+  "alerts.json": "c72777add4fb",
   "labels.json": "cb176aa61ba3",
   "schedule.json": "7ea6042dc861"
  },
  "fuentes": {
   "ayuntamiento": {
    "ok": true,
-   "n": 49,
-   "fecha": "2026-12-27T06:55:00+01:00"
+   "n": 50,
+   "fecha": "2026-12-27T07:15:01+01:00"
   },
   "emt": {
    "ok": true,
    "n": 17,
-   "fecha": "2026-12-27T06:55:00+01:00"
+   "fecha": "2026-12-27T07:15:01+01:00"
   }
  },
  "gtfs": {
@@ -31,7 +31,7 @@
    "hasta": "20271231"
   }
  },
- "avisos": 66,
+ "avisos": 67,
  "siguiente_en_min": 20,
  "latido_min": 60,
  "atribucion": [
