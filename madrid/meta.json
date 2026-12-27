@@ -3,12 +3,8 @@
  "ciudad": "madrid",
  "formato": 1,
  "actualizado": "2026-12-27T00:15:00+01:00",
- "publicado": "2026-12-27T00:15:00+01:00",
- "cambios": [
-  "network.json",
-  "alerts.json",
-  "schedule.json"
- ],
+ "publicado": "2026-12-27T01:55:00+01:00",
+ "cambios": [],
  "versiones": {
   "network.json": "fc5f743103a7",
   "alerts.json": "98e7cb770a7b",
@@ -19,12 +15,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 49,
-   "fecha": "2026-12-27T00:15:00+01:00"
+   "fecha": "2026-12-27T01:55:00+01:00"
   },
   "emt": {
    "ok": true,
    "n": 17,
-   "fecha": "2026-12-27T00:15:00+01:00"
+   "fecha": "2026-12-27T01:55:00+01:00"
   }
  },
  "gtfs": {
@@ -34,15 +30,15 @@
   }
  },
  "avisos": 66,
- "siguiente_en_min": 20,
+ "siguiente_en_min": 60,
  "latido_min": 60,
  "atribucion": [
   "Origen de los datos: Ayuntamiento de Madrid (datos.madrid.es)",
   "EMT Madrid MobilityLabs"
  ],
  "equipo": {
-  "bateria": 61,
-  "temperatura": 26.9,
+  "bateria": 59,
+  "temperatura": 23.5,
   "cargando": false,
   "salud": "GOOD"
  }
