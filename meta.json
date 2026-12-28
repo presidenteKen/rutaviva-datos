@@ -3,7 +3,7 @@
  "ciudad": "zaragoza",
  "formato": 1,
  "actualizado": "2026-12-24T10:40:00+01:00",
- "publicado": "2026-12-28T00:30:00+01:00",
+ "publicado": "2026-12-28T01:45:00+01:00",
  "cambios": [],
  "versiones": {
   "network.json": "901af42feca0",
@@ -15,12 +15,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 34,
-   "fecha": "2026-12-28T00:30:00+01:00"
+   "fecha": "2026-12-28T01:45:00+01:00"
   },
   "avanza": {
    "ok": true,
    "n": 0,
-   "fecha": "2026-12-28T00:30:00+01:00"
+   "fecha": "2026-12-28T01:45:00+01:00"
   }
  },
  "gtfs": {
@@ -34,7 +34,7 @@
   }
  },
  "avisos": 38,
- "siguiente_en_min": 15,
+ "siguiente_en_min": 30,
  "latido_min": 60,
  "atribucion": [
   "Origen de los datos: Ayuntamiento de Zaragoza",
@@ -42,8 +42,8 @@
  ],
  "equipo": {
   "bateria": 7,
-  "temperatura": 24.4,
+  "temperatura": 25.3,
   "cargando": false,
-  "salud": "GOOD"
+  "salud": "9"
  }
 }
