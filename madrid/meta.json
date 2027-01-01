@@ -2,14 +2,15 @@
  "app": "rutaviva",
  "ciudad": "madrid",
  "formato": 1,
- "actualizado": "2027-01-01T23:55:00+01:00",
- "publicado": "2027-01-01T23:55:00+01:00",
+ "actualizado": "2027-01-02T00:15:00+01:00",
+ "publicado": "2027-01-02T00:15:00+01:00",
  "cambios": [
+  "network.json",
   "alerts.json"
  ],
  "versiones": {
-  "network.json": "3b0c622436ca",
-  "alerts.json": "284b3ccd8e4f",
+  "network.json": "999c1004c953",
+  "alerts.json": "0972ab9e0abe",
   "labels.json": "43e5f9b160cb",
   "schedule.json": "7104f9c67874"
  },
@@ -17,12 +18,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 80,
-   "fecha": "2027-01-01T23:55:00+01:00"
+   "fecha": "2027-01-02T00:15:00+01:00"
   },
   "emt": {
    "ok": true,
-   "n": 44,
-   "fecha": "2027-01-01T23:55:00+01:00"
+   "n": 41,
+   "fecha": "2027-01-02T00:15:00+01:00"
   }
  },
  "gtfs": {
@@ -31,7 +32,7 @@
    "hasta": "20271231"
   }
  },
- "avisos": 124,
+ "avisos": 121,
  "siguiente_en_min": 20,
  "latido_min": 60,
  "atribucion": [
@@ -39,8 +40,8 @@
   "EMT Madrid MobilityLabs"
  ],
  "equipo": {
-  "bateria": 74,
-  "temperatura": 21.5,
+  "bateria": 72,
+  "temperatura": 24.7,
   "cargando": false,
   "salud": "GOOD"
  }
