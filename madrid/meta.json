@@ -2,14 +2,14 @@
  "app": "rutaviva",
  "ciudad": "madrid",
  "formato": 1,
- "actualizado": "2027-01-02T09:35:01+01:00",
- "publicado": "2027-01-02T09:35:01+01:00",
+ "actualizado": "2027-01-02T09:55:00+01:00",
+ "publicado": "2027-01-02T09:55:00+01:00",
  "cambios": [
   "alerts.json"
  ],
  "versiones": {
   "network.json": "999c1004c953",
-  "alerts.json": "814c4cdc88bd",
+  "alerts.json": "8ea00b638f95",
   "labels.json": "43e5f9b160cb",
   "schedule.json": "7104f9c67874"
  },
@@ -17,12 +17,12 @@
   "ayuntamiento": {
    "ok": true,
    "n": 80,
-   "fecha": "2027-01-02T09:35:01+01:00"
+   "fecha": "2027-01-02T09:55:00+01:00"
   },
   "emt": {
    "ok": true,
    "n": 41,
-   "fecha": "2027-01-02T09:35:01+01:00"
+   "fecha": "2027-01-02T09:55:00+01:00"
   }
  },
  "gtfs": {
